@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: 159749281332.dkr.ecr.ap-southeast-1.amazonaws.com/3-tier-user-platform-backend
-  tag: d26c7ecdf567038ed1ce15ef3932d9dba7aebbbb
+  tag: bde0f82658ccdff62a3bd20c9b4b5ca2dd38d195
   pullPolicy: IfNotPresent
 service:
   type: ClusterIP
